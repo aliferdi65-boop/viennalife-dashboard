@@ -1,0 +1,161 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Inter,Arial,sans-serif;
+  background:#071b38;
+  color:#fff;
+}
+
+.app{
+  min-height:100vh;
+  background:
+  radial-gradient(circle at top right,#214d89 0%,#0b1d3b 45%,#06142b 100%);
+}
+
+.header{
+
+  height:90px;
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:0 35px;
+
+  border-bottom:3px solid #d8b05d;
+
+  background:rgba(10,30,60,.85);
+
+  backdrop-filter:blur(15px);
+
+}
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:18px;
+
+}
+
+.logo img{
+
+height:55px;
+
+}
+
+.logo h1{
+
+font-size:48px;
+
+font-weight:900;
+
+}
+
+.logo span{
+
+color:#d8b05d;
+
+font-size:15px;
+
+}
+
+.title{
+
+text-align:center;
+
+}
+
+.title h2{
+
+font-size:30px;
+
+}
+
+.title p{
+
+color:#d8b05d;
+
+margin-top:5px;
+
+}
+
+.clock{
+
+text-align:right;
+
+}
+
+.clock h3{
+
+font-size:18px;
+
+opacity:.8;
+
+}
+
+.clock h1{
+
+font-size:52px;
+
+color:#ffd46a;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:20px;
+
+padding:25px 35px;
+
+}
+
+.card{
+
+background:linear-gradient(145deg,#214376,#17335e);
+
+padding:25px;
+
+border-radius:20px;
+
+box-shadow:0 15px 30px rgba(0,0,0,.35);
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.card h4{
+
+color:#ffd46a;
+
+margin-bottom:10px;
+
+font-size:18px;
+
+}
+
+.card h2{
+
+font-size:48px;
+
+font-weight:800;
+
+}
